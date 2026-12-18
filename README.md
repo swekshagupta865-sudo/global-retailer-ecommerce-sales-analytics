@@ -150,11 +150,11 @@ global-retailer-ecommerce-sales-analytics/
 │   └── Exchange_Rates.csv
 │
 ├── notebooks/
-│   └── END_TO_END_PROJECT.ipynb
+│   └── E_commerce analytics python.ipynb
 │
 ├── powerbi/
-│   ├── Power BI Report.pdf
-│   └── Power BI Dashboard.pbix
+│   ├── powerbi project pdf.pdf
+│   └── powerbi project.pbix
 │
 ├── images/
 │   ├── executive-overview.png
